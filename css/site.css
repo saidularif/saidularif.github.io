@@ -1,0 +1,15 @@
+/* Shared styles for every page */
+:root{--bg:#F5F7FA;--card:#FFFFFF;--ink:#16202C;--text:#33404F;--muted:#556170;--line:#DDE3EA;--line2:#C3CCD7;--soft:#E6EBF1;--accent:#2459A6;--accent-ink:#2459A6;color-scheme:light}
+[data-theme="dark"]{--bg:#0F1620;--card:#18212D;--ink:#E8EDF3;--text:#C3CDD8;--muted:#8C99A8;--line:#263241;--line2:#3A4758;--soft:#222C39;--accent:#2459A6;--accent-ink:#92ACD3;color-scheme:dark}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.lk:hover{text-decoration:underline}
+.arw{display:inline-block;transition:transform .2s ease}
+a:hover .arw,button:hover .arw{transform:translateX(3px)}
+.icon-sun{display:none}
+[data-theme="dark"] .icon-sun{display:inline-flex}
+[data-theme="dark"] .icon-moon{display:none}
+[data-if][hidden]{display:none!important}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
