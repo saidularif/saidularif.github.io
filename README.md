@@ -1,50 +1,65 @@
-# Md Saidul Islam Arif — portfolio website (Version 1.0)
+# Md Saidul Islam Arif
 
-A five-page static website: plain HTML, CSS and JavaScript. It needs no build step and no server code, so it runs on GitHub Pages as it is.
+**Climate geographer** · M.Sc. student in Geography · Graduate Teaching Assistant, Department of Geosciences, University of Arkansas
 
-| Page | File |
-|---|---|
-| Home | `index.html` |
-| Research & Publications | `research.html` |
-| Projects | `projects.html` |
-| Experience & Teaching | `experience.html` |
-| Education & Awards | `education.html` |
+**Website:** https://saidularif.github.io
 
-Every page fits on one screen and scales to the visitor's window. Dark mode is remembered across pages.
+> I grew up on the coast of Bangladesh, where cyclones, salt water and heat shape daily life and livelihoods. That coast became my question. Today I model climate extremes in vulnerable regions, especially heat, drought and soil salinity striking together, using machine learning, GIS and remote sensing. Along the way I found my place in the classroom, and I am working toward a career in academia.
 
-## Publish on GitHub Pages
+---
 
-1. Sign in to GitHub and create a **new public repository**.
-   - Name it `saidularif.github.io` to get the address **https://saidularif.github.io**. The repository name must match your GitHub username.
-   - With any other name, for example `portfolio`, the address is `https://saidularif.github.io/portfolio/`.
-2. In the new repository, choose **Add file → Upload files**.
-3. Drag in everything **inside** this folder: `index.html`, the other four `.html` files, and the `css`, `js` and `assets` folders. `index.html` must sit at the top level, not inside another folder. Then click **Commit changes**.
-4. Go to **Settings → Pages**. Under *Build and deployment*, set *Source* to **Deploy from a branch** and *Branch* to **main** with folder **/ (root)**, then click **Save**.
-5. Wait a minute or two, then open your address. Later changes go live a minute or so after you commit them.
+## Research
 
-The hidden file `.nojekyll` tells GitHub to serve the files exactly as they are. If your upload skips it, the site still works.
+I study **compound climate hazards**: what happens when heat, drought and salty soil hit the same land at the same time.
 
-### Using your own domain (optional)
+**Ongoing**
+- *Spatiotemporal dynamics of global soil salinity during 1980–2024.* Trends, acceleration and hotspots of soil salinity across the world's land at 1 km resolution.
+- *Compound heat, drought and salinity extremes and their impacts on global crop yields.*
 
-Buy a domain, then under **Settings → Pages → Custom domain** enter it and follow GitHub's DNS instructions.
+**Regions:** coastal Bangladesh · the Lower Mississippi · global drylands
 
-## Things to fill in later
+## Publications
 
-- **CV button:** each page's menu has `href="#"` on the CV link. Add your CV to `assets/` (for example `assets/Arif_CV.pdf`) and change that link on all five pages.
-- **Projects → "Open app":** replace `href="#"` with your Earth Engine app link when it is live. The map on that page is a demo with made-up data, and it is labelled as a demo.
-- **AAG 2027 poster:** when it's ready, export it as an image and a PDF into `assets/posters/`. Then copy the pattern the SWAAG and GeoHog posters use in `research.html`.
+1. **Islam Arif, M. S.**, Mahdi, I., Rafi, M. A., Khan, S. J., & Rahman, M. M. (2023). Cyclone exposure mapping in coastal Bangladesh: A multi-criteria decision analysis. *Heliyon, 9*(10), e21259. https://doi.org/10.1016/j.heliyon.2023.e21259
+2. Rahman, M. M., Tasnim, F., Uddin, A., Chayan, M. S. I., **Islam Arif, M. S.**, Asikunnaby, & Hossain, M. T. (2023). Assessing vulnerability in ethnic Munda community: A study on a cyclone-prone area of Bangladesh. *International Journal of Disaster Risk Reduction, 95*, 103884. https://doi.org/10.1016/j.ijdrr.2023.103884
+3. Rahman, M. M., **Islam Arif, M. S.**, Hossain, Md. T., Almohamad, H., Al Dughairi, A. A., Al-Mutiry, M., & Abdo, H. G. (2023). Households' vulnerability assessment: Empirical evidence from cyclone-prone area of Bangladesh. *Geoscience Letters, 10*(1), 26. https://doi.org/10.1186/s40562-023-00280-z
+4. Rahman, M. M., **Islam Arif, M. S.**, Mahdi, I., Rafi, Md. A., Chisty, M. A., & Khan, S. J. (2022). Cyclone vulnerability in ethnic minority: A case study among Rakhain community of Bangladesh. *International Journal of Disaster Risk Reduction, 83*, 103449. https://doi.org/10.1016/j.ijdrr.2022.103449
 
-## Folder layout
+## Conference posters
 
-```
-index.html, research.html, projects.html, experience.html, education.html
-css/site.css      colours for light and dark mode, shared styles
-js/site.js        dark mode button and fit-to-screen scaling
-assets/img/       your photo
-assets/posters/   poster images, thumbnails and PDFs
-assets/favicon.svg
-```
+| Year | Poster | Meeting |
+|---|---|---|
+| 2027 | Spatiotemporal dynamics of global soil salinity during 1980–2024 (with S. Feng) | AAG Annual Meeting · New York, NY · Feb 8–12 *(upcoming)* |
+| 2026 | Compound Climate Hazard and Socioenvironmental Exposure in the Lower Mississippi Region | SWAAG · Texas Tech University, Lubbock, TX |
+| 2026 | Spatiotemporal dynamics of global soil salinity and its environmental drivers (with S. Feng) | GeoHog · University of Arkansas |
 
-To change text, open the `.html` file in any text editor (GitHub's own editor works too), edit the words, and commit.
+The presented posters are on the [Research page](https://saidularif.github.io/research.html#posters).
 
-Phones: every page shrinks to fit the screen. On a phone held upright the text gets small, so a separate phone layout would be a good next step.
+## Teaching
+
+Graduate Teaching Assistant, Department of Geosciences, University of Arkansas (Aug 2025 – present)
+
+- Geospatial Applications & Information Science · Fall 2026
+- Global Change · Spring 2026
+- Meteorology · Fall 2025
+
+## Tools
+
+Python · JavaScript · Google Earth Engine · ArcGIS Pro · QGIS · regression, decision trees, random forests, SVM · Linux · cluster computing
+
+## Memberships
+
+American Association of Geographers (AAG) · American Society for Photogrammetry and Remote Sensing (ASPRS)
+
+## Get in touch
+
+I'm open to research collaboration.
+
+- Email: ma277@uark.edu
+- Google Scholar: https://scholar.google.com/citations?user=EBz9J6sAAAAJ
+- ORCID: https://orcid.org/0000-0003-3372-6548
+- LinkedIn: https://www.linkedin.com/in/saidularif
+
+---
+
+<sub>This repository holds my personal website: five pages (Home, Research, Projects, Experience, Education) in plain HTML, CSS and JavaScript, with a dark mode and a layout that fits any screen. It is hosted on GitHub Pages. © 2026 Md Saidul Islam Arif</sub>
